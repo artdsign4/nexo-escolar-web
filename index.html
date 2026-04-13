@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nexo Escolar — Gestión Simple para Jardines de Infantes</title>
+  <meta name="description" content="Nexo Escolar es la plataforma de gestión exclusiva para jardines de infantes. Diaritos, informes pedagógicos, agenda, comedor y facturación integrados en un solo lugar. Más de 10 años de experiencia en nivel inicial.">
+  <meta name="keywords" content="gestión jardín de infantes, software jardín infantes, plataforma educativa inicial, diaritos digitales, informes pedagógicos, gestión escolar, jardín de infantes argentina, sistema de gestión educativa, nivel inicial">
+  <meta name="author" content="Nexo Escolar">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://nexoescolar.com.ar/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://nexoescolar.com.ar/">
+  <meta property="og:title" content="Nexo Escolar — Gestión Simple para Jardines de Infantes">
+  <meta property="og:description" content="La plataforma de gestión creada exclusivamente para jardines de infantes. Más de 10 años de experiencia en nivel inicial.">
+  <meta property="og:image" content="https://nexoescolar.com.ar/logo.png">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:site_name" content="Nexo Escolar">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Nexo Escolar — Gestión Simple para Jardines de Infantes">
+  <meta name="twitter:description" content="La plataforma de gestión creada exclusivamente para jardines de infantes.">
+  <meta name="twitter:image" content="https://nexoescolar.com.ar/logo.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Nexo Escolar",
+    "description": "Plataforma de gestión exclusiva para jardines de infantes.",
+    "url": "https://nexoescolar.com.ar",
+    "applicationCategory": "EducationalApplication",
+    "operatingSystem": "Web, iOS, Android",
+    "provider": {
+      "@type": "Organization",
+      "name": "Nexo Escolar",
+      "url": "https://nexoescolar.com.ar",
+      "email": "nexoescolar10@gmail.com",
+      "areaServed": "AR"
+    }
+  }
+  </script>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; color: #1a1a2e; background: #fff; -webkit-text-size-adjust: 100%; }
+    :root { --p: #3d2d9e; --p2: #5240c4; --pl: #eeebff; --pm: #c8c0f7; --pd: #2a1e7a; --text: #1a1a2e; --muted: #5a5870; --border: #e0daf5; }
+    .site { max-width: 1080px; margin: 0 auto; padding: 0 28px; }
+    nav { display: flex; align-items: center; justify-content: space-between; padding: 16px 0; border-bottom: 1px solid var(--border); flex-wrap: wrap; gap: 12px; }
+    .logo-img { height: 36px; width: auto; }
+    .nav-links { display: flex; gap: 24px; align-items: center; }
+    .nav-links a { font-size: 13px; color: var(--muted); text-decoration: none; transition: color .15s; }
+    .nav-links a:hover { color: var(--p); }
+    .nav-cta { background: var(--p); color: #fff; border: none; padding: 9px 20px; border-radius: 8px; font-size: 13px; cursor: pointer; font-weight: 600; text-decoration: none; }
+    .nav-cta:hover { background: var(--p2); }
+    .hero-wrap { background: linear-gradient(155deg, #f0eeff 0%, #f7f5ff 55%, #fff 100%); padding: 80px 28px 72px; }
+    .hero { text-align: center; max-width: 720px; margin: 0 auto; }
+    .badge { display: inline-block; background: #fff; color: var(--p); font-size: 12px; padding: 5px 16px; border-radius: 20px; margin-bottom: 22px; border: 1px solid var(--pm); font-weight: 600; }
+    .hero h1 { font-size: clamp(32px, 5vw, 46px); font-weight: 700; line-height: 1.13; color: #0f0b2d; max-width: 660px; margin: 0 auto 18px; }
+    .hero h1 span { color: var(--p); }
+    .hero p { font-size: clamp(15px, 2vw, 17px); color: var(--muted); max-width: 500px; margin: 0 auto 36px; line-height: 1.65; }
+    .hero-btns { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+    .btn-primary { background: var(--p); color: #fff; border: none; padding: 13px 30px; border-radius: 8px; font-size: 15px; cursor: pointer; font-weight: 600; text-decoration: none; display: inline-block; }
+    .btn-primary:hover { background: var(--p2); }
+    .btn-ghost { background: #fff; color: var(--p); border: 2px solid var(--p); padding: 12px 28px; border-radius: 8px; font-size: 15px; cursor: pointer; font-weight: 600; text-decoration: none; display: inline-block; }
+    .btn-ghost:hover { background: var(--pl); }
+    .slabel { display: inline-block; background: var(--pl); color: var(--p); font-size: 11px; text-transform: uppercase; letter-spacing: .1em; padding: 4px 12px; border-radius: 20px; margin-bottom: 14px; font-weight: 700; }
+    .sh2 { font-size: clamp(24px, 3.5vw, 30px); font-weight: 700; color: var(--text); margin-bottom: 12px; }
+    .slead { font-size: 15px; color: var(--muted); max-width: 560px; line-height: 1.7; margin-bottom: 36px; }
+    .section { padding: 64px 0; }
+    .modules-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+    .mod-card { background: #fff; border-radius: 12px; border: 1.5px solid var(--border); cursor: pointer; transition: border-color .15s, box-shadow .15s; }
+    .mod-card:hover { border-color: var(--pm); box-shadow: 0 4px 16px rgba(61,45,158,.08); }
+    .mod-card.open { border-color: var(--p); box-shadow: 0 4px 20px rgba(61,45,158,.13); }
+    .mod-header { padding: 18px 18px 16px; display: flex; align-items: flex-start; gap: 13px; }
+    .mod-icon { min-width: 36px; height: 36px; border-radius: 10px; background: var(--pl); display: flex; align-items: center; justify-content: center; margin-top: 1px; flex-shrink: 0; }
+    .mod-icon svg { width: 17px; height: 17px; stroke: var(--p); fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    .mod-title { flex: 1; }
+    .mod-title h3 { font-size: 14px; font-weight: 700; color: var(--text); margin-bottom: 3px; }
+    .mod-title p { font-size: 12px; color: var(--muted); line-height: 1.5; }
+    .mod-arrow { font-size: 10px; color: var(--pm); margin-top: 3px; transition: transform .2s; flex-shrink: 0; }
+    .mod-card.open .mod-arrow { transform: rotate(180deg); color: var(--p); }
+    .mod-detail { display: none; padding: 0 18px 18px; border-top: 1px solid #ede9fb; }
+    .mod-card.open .mod-detail { display: block; }
+    .mod-detail-inner { padding-top: 13px; }
+    .mod-detail p { font-size: 13px; color: var(--muted); line-height: 1.7; margin-bottom: 8px; }
+    .mod-detail ul { padding-left: 16px; margin-bottom: 8px; }
+    .mod-detail ul li { font-size: 13px; color: var(--muted); line-height: 1.65; margin-bottom: 4px; }
+    .hl { background: #f3f0ff; border-radius: 8px; padding: 11px 14px; margin-bottom: 10px; border-left: 3px solid var(--p); }
+    .hl p { font-size: 13px; color: var(--pd); line-height: 1.65; margin: 0; font-weight: 500; }
+    .arca-badge { display: inline-flex; align-items: center; gap: 6px; background: var(--pl); border: 1px solid var(--pm); border-radius: 20px; padding: 4px 12px; font-size: 11px; color: var(--p); margin-bottom: 10px; font-weight: 700; }
+    .arca-badge svg { width: 11px; height: 11px; stroke: var(--p); fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .mobile-wrap { background: var(--pl); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); padding: 40px 28px; }
+    .mobile-inner { max-width: 1080px; margin: 0 auto; display: flex; align-items: center; gap: 40px; flex-wrap: wrap; }
+    .mobile-icon-big { width: 64px; height: 64px; background: var(--p); border-radius: 16px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .mobile-icon-big svg { width: 32px; height: 32px; stroke: #fff; fill: none; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+    .mobile-text h3 { font-size: 18px; font-weight: 700; color: var(--text); margin-bottom: 6px; }
+    .mobile-text p { font-size: 14px; color: var(--muted); line-height: 1.65; max-width: 540px; }
+    .mobile-pills { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+    .mpill { background: #fff; border: 1px solid var(--pm); border-radius: 20px; padding: 4px 13px; font-size: 12px; color: var(--p); font-weight: 600; }
+    .about-wrap { background: var(--p); padding: 72px 28px; }
+    .about-inner { max-width: 1080px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 52px; align-items: start; }
+    .slabel-w { display: inline-block; background: rgba(255,255,255,.18); color: #fff; font-size: 11px; text-transform: uppercase; letter-spacing: .1em; padding: 4px 12px; border-radius: 20px; margin-bottom: 16px; font-weight: 700; }
+    .exp-badge { display: inline-flex; align-items: center; gap: 10px; background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.28); border-radius: 12px; padding: 10px 18px; margin-bottom: 20px; }
+    .exp-num { font-size: 30px; font-weight: 700; color: #fff; line-height: 1; }
+    .exp-text { font-size: 13px; color: rgba(255,255,255,.85); line-height: 1.4; }
+    .about-text h2 { font-size: clamp(22px, 3vw, 27px); font-weight: 700; color: #fff; margin-bottom: 18px; line-height: 1.3; }
+    .about-text p { font-size: 14px; color: rgba(255,255,255,.82); line-height: 1.75; margin-bottom: 12px; }
+    .ai-pill { display: inline-flex; align-items: center; gap: 7px; background: rgba(255,255,255,.18); border: 1px solid rgba(255,255,255,.32); border-radius: 20px; padding: 5px 14px; font-size: 12px; color: #fff; font-weight: 700; margin-bottom: 14px; }
+    .ai-pill svg { width: 13px; height: 13px; stroke: #fff; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+    .about-cards { display: flex; flex-direction: column; gap: 12px; }
+    .about-card { background: rgba(255,255,255,.1); border-radius: 12px; padding: 18px 20px; border: 1px solid rgba(255,255,255,.18); }
+    .about-card-header { display: flex; align-items: center; gap: 10px; margin-bottom: 7px; }
+    .about-card-icon { width: 30px; height: 30px; border-radius: 8px; background: rgba(255,255,255,.18); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .about-card-icon svg { width: 14px; height: 14px; stroke: #fff; fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    .about-card h4 { font-size: 13px; font-weight: 700; color: #fff; }
+    .about-card p { font-size: 12px; color: rgba(255,255,255,.74); line-height: 1.65; margin: 0; }
+    .domain-wrap { background: #f7f5ff; padding: 48px 28px; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .domain-inner { max-width: 1080px; margin: 0 auto; display: flex; align-items: center; gap: 40px; flex-wrap: wrap; }
+    .domain-icon { width: 56px; height: 56px; background: var(--pl); border-radius: 14px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; border: 1.5px solid var(--pm); }
+    .domain-icon svg { width: 26px; height: 26px; stroke: var(--p); fill: none; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+    .domain-text h3 { font-size: 17px; font-weight: 700; color: var(--text); margin-bottom: 6px; }
+    .domain-text p { font-size: 14px; color: var(--muted); line-height: 1.65; max-width: 600px; }
+    .opt-badge { display: inline-block; background: #fff; border: 1px solid var(--pm); border-radius: 20px; padding: 3px 11px; font-size: 11px; color: var(--p); font-weight: 700; margin-bottom: 8px; }
+    .why-wrap { background: #f7f5ff; padding: 68px 28px; }
+    .why-inner { max-width: 1080px; margin: 0 auto; }
+    .why-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 32px; }
+    .why-item { display: flex; gap: 16px; align-items: flex-start; background: #fff; border-radius: 12px; padding: 20px; border: 1.5px solid var(--border); }
+    .why-num { min-width: 34px; height: 34px; border-radius: 50%; background: var(--pl); color: var(--p); font-size: 13px; font-weight: 700; display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 1px; }
+    .why-item h3 { font-size: 14px; font-weight: 700; color: var(--text); margin-bottom: 5px; }
+    .why-item p { font-size: 13px; color: var(--muted); line-height: 1.6; }
+    .pricing-wrap { padding: 68px 28px; }
+    .pricing-box { background: #1a0f5e; border-radius: 16px; padding: 44px 40px; max-width: 580px; margin: 0 auto; text-align: center; }
+    .slabel-dark { display: block; font-size: 11px; color: #a89ff0; text-transform: uppercase; letter-spacing: .1em; margin-bottom: 10px; font-weight: 700; }
+    .pricing-box h3 { font-size: 22px; font-weight: 700; margin-bottom: 12px; color: #fff; }
+    .pricing-box p { font-size: 14px; color: #b0aae0; line-height: 1.7; margin-bottom: 22px; }
+    .pricing-tags { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-bottom: 28px; }
+    .ptag { font-size: 12px; background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.2); border-radius: 20px; padding: 5px 14px; color: #d4cfff; }
+    .btn-w { background: #fff; color: #1a0f5e; border: none; padding: 12px 28px; border-radius: 8px; font-size: 14px; cursor: pointer; font-weight: 700; text-decoration: none; display: inline-block; }
+    .btn-w:hover { opacity: .9; }
+    .contact-wrap { background: #f3f0ff; padding: 68px 28px; border-top: 1px solid #d9d3f5; }
+    .contact-inner { max-width: 520px; margin: 0 auto; }
+    .contact-inner h2 { font-size: 26px; font-weight: 700; margin-bottom: 8px; color: var(--text); }
+    .contact-inner p.sub { font-size: 14px; color: var(--muted); margin-bottom: 28px; line-height: 1.6; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 10px; }
+    .form-group { display: flex; flex-direction: column; gap: 5px; margin-bottom: 10px; }
+    label { font-size: 12px; color: var(--muted); font-weight: 600; }
+    input, select, textarea { width: 100%; padding: 10px 12px; border: 1.5px solid var(--pm); border-radius: 8px; background: #fff; color: var(--text); font-size: 13px; font-family: inherit; transition: border-color .15s; }
+    input:focus, select:focus, textarea:focus { outline: none; border-color: var(--p); }
+    textarea { resize: vertical; min-height: 88px; }
+    .form-submit { width: 100%; background: var(--p); color: #fff; border: none; padding: 13px; border-radius: 8px; font-size: 14px; cursor: pointer; margin-top: 6px; font-weight: 700; transition: background .15s; }
+    .form-submit:hover { background: var(--p2); }
+    .form-note { font-size: 11px; color: var(--muted); text-align: center; margin-top: 10px; }
+    footer { padding: 28px 0; border-top: 1px solid var(--border); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
+    footer p { font-size: 12px; color: #999; }
+    footer a.mail { color: var(--p); text-decoration: none; font-size: 12px; }
+    @media (max-width: 768px) {
+      .nav-links { display: none; }
+      .hero-wrap { padding: 56px 20px 48px; }
+      .site { padding: 0 20px; }
+      .about-inner { grid-template-columns: 1fr; gap: 32px; }
+      .why-grid { grid-template-columns: 1fr; }
+      .form-row { grid-template-columns: 1fr; }
+      .pricing-box { padding: 32px 24px; }
+      .mobile-inner, .domain-inner { gap: 24px; }
+      .modules-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 480px) {
+      .hero-btns { flex-direction: column; align-items: center; }
+      .btn-primary, .btn-ghost { width: 100%; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="site">
+  <nav>
+    <a href="/"><img src="logo.png" class="logo-img" alt="Nexo Escolar — Gestión Simple"></a>
+    <div class="nav-links">
+      <a href="#modulos">Módulos</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#precio">Precio</a>
+      <a href="#contacto">Contacto</a>
+    </div>
+    <a href="#contacto" class="nav-cta">Solicitar información</a>
+  </nav>
+</div>
+
+<div class="hero-wrap">
+  <div class="site">
+    <div class="hero">
+      <div class="badge">Gestión simple para jardines de infantes</div>
+      <h1>El jardín más organizado, <span>con menos esfuerzo</span></h1>
+      <p>Nexo Escolar conecta a docentes, familias y directivos en una única plataforma. Menos papeles, menos grupos de WhatsApp, más tiempo para lo que importa.</p>
+      <div class="hero-btns">
+        <a href="#contacto" class="btn-primary">Quiero conocerlo</a>
+        <a href="#modulos" class="btn-ghost">Ver módulos</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="site">
+  <section class="section" id="modulos">
+    <div class="slabel">Módulos</div>
+    <h2 class="sh2">Todo lo que necesita un jardín, en un solo lugar</h2>
+    <p class="slead">Cada jardín activa los módulos que necesita. Podés empezar con lo esencial y sumar funcionalidades a medida que crecés. Hacé clic en cada módulo para ver el detalle.</p>
+    <div class="modules-grid">
+
+      <article class="mod-card" onclick="tog(this)">
+        <div class="mod-header"><div class="mod-icon"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg></div><div class="mod-title"><h3>Diaritos</h3><p>El diario digital de cada sala</p></div><div class="mod-arrow">▼</div></div>
+        <div class="mod-detail"><div class="mod-detail-inner">
+          <p>Cada sala publica su propio diarito digital: un diario periódico con todo lo que pasa en el día a día del jardín, armado con fotos, videos, audios y cualquier contenido multimedia.</p>
+          <p>Las familias lo reciben al instante, pueden ver el historial completo y comentar cada publicación desde la app.</p>
+          <ul><li>Publicaciones multimedia: fotos, videos, audios y más</li><li>Notificación inmediata a las familias</li><li>Las familias pueden comentar cada entrada</li><li>Historial permanente organizado por sala</li><li>Sin grupos de WhatsApp ni archivos sueltos</li></ul>
+        </div></div>
+      </article>
+
+      <article class="mod-card" onclick="tog(this)">
+        <div class="mod-header"><div class="mod-icon"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.18 2 2 0 0 1 3.6 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.64a16 16 0 0 0 6 6l.94-.94a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div><div class="mod-title"><h3>Agenda y comunicación</h3><p>Todo centralizado, con registro</p></div><div class="mod-arrow">▼</div></div>
+        <div class="mod-detail"><div class="mod-detail-inner">
+          <p>Circulares, eventos, avisos y mensajes con las familias en un único canal oficial del jardín.</p>
+          <ul><li>Envío de comunicados a todo el jardín o por sala</li><li>Agenda institucional compartida</li><li>Confirmaciones de lectura</li><li>Historial completo de comunicaciones</li></ul>
+        </div></div>
+      </article>
+
+      <article class="mod-card" onclick="tog(this)">
+        <div class="mod-header"><div class="mod-icon"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div><div class="mod-title"><h3>Informes pedagógicos</h3><p>Digitales, firmados y con seguimiento real</p></div><div class="mod-arrow">▼</div></div>
+        <div class="mod-detail"><div class="mod-detail-inner">
+          <div class="hl"><p>La docente graba una nota de voz desde el celular — en el momento, en tiempo real — y el sistema la transcribe automáticamente. Sin escribir nada. Sin papeles.</p></div>
+          <p>Durante todo el período, cada docente va acumulando insumos. Al generar el informe, el sistema consolida todo en un borrador listo para editar.</p>
+          <ul><li>Grabación de voz con transcripción automática</li><li>Consolidación automática al generar el informe</li><li>Aplica al informe de mitad y fin de año</li><li>Firma de docente, directivos y especiales</li><li>Entrega privada por familia con notificación</li></ul>
+        </div></div>
+      </article>
+
+      <article class="mod-card" onclick="tog(this)">
+        <div class="mod-header"><div class="mod-icon"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div><div class="mod-title"><h3>Gestión institucional</h3><p>El núcleo administrativo del jardín</p></div><div class="mod-arrow">▼</div></div>
+        <div class="mod-detail"><div class="mod-detail-inner">
+          <p>Panel completo para administrar todos los actores y estructuras del jardín desde un solo lugar.</p>
+          <ul><li>Alta y gestión de alumnos con legajo digital</li><li>Familias con múltiples contactos por nene/nena</li><li>Docentes, docentes especiales y equipo directivo</li><li>Salas y turnos por ciclo lectivo</li><li>Inscripciones, asignaciones y control de accesos</li></ul>
+        </div></div>
+      </article>
+
+      <article class="mod-card" onclick="tog(this)">
+        <div class="mod-header"><div class="mod-icon"><svg viewBox="0 0 24 24"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg></div><div class="mod-title"><h3>Comedor</h3><p>Control diario, programación y facturación automática</p></div><div class="mod-arrow">▼</div></div>
+        <div class="mod-detail"><div class="mod-detail-inner">
+          <p>La asistencia la puede cargar el equipo del jardín o las mismas familias desde su panel.</p>
+          <div class="hl"><p>Una familia puede programar que su hijo/a se queda los martes y jueves, y el sistema lo registra automáticamente cada semana. Sin confirmar cada vez.</p></div>
+          <ul><li>Carga diaria por el jardín o por las familias</li><li>Programación fija por días de la semana</li><li>Menús y planificación mensual</li><li>Integración total con facturación</li></ul>
+        </div></div>
+      </article>
+
+      <article class="mod-card" onclick="tog(this)">
+        <div class="mod-header"><div class="mod-icon"><svg viewBox="0 0 24 24"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div><div class="mod-title"><h3>Facturación</h3><p>Factura real, cobros claros, cero confusión</p></div><div class="mod-arrow">▼</div></div>
+        <div class="mod-detail"><div class="mod-detail-inner">
+          <div class="arca-badge"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>Conectado con ARCA (ex AFIP)</div>
+          <p>Emite facturas electrónicas reales con CAE directamente desde la plataforma.</p>
+          <div class="hl"><p>Cerrar la facturación de todo el jardín es cuestión de pocos clics. El sistema ya sabe qué le corresponde a cada familia.</p></div>
+          <ul><li>Factura electrónica real con CAE — integración ARCA</li><li>Cierre mensual automatizado</li><li>Cada familia sube su comprobante en 2 clics</li><li>Fin de las transferencias sin identificar</li><li>Estado de cuenta visible en tiempo real</li></ul>
+        </div></div>
+      </article>
+
+      <article class="mod-card" onclick="tog(this)">
+        <div class="mod-header"><div class="mod-icon"><svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></div><div class="mod-title"><h3>Tienda</h3><p>Stock, ventas y facturación, todo integrado</p></div><div class="mod-arrow">▼</div></div>
+        <div class="mod-detail"><div class="mod-detail-inner">
+          <p>El jardín carga los productos que ofrece — guardapolvos, materiales, artículos institucionales — y gestiona el stock directamente.</p>
+          <div class="hl"><p>A medida que se asignan productos a las familias, todo queda registrado. Al facturar, el sistema lo suma automáticamente.</p></div>
+          <ul><li>Gestión de productos con control de stock</li><li>Asignación a familias desde el panel</li><li>Integración total con facturación</li><li>Fin del Excel para llevar la cuenta</li></ul>
+        </div></div>
+      </article>
+
+    </div>
+  </section>
+</div>
+
+<div class="mobile-wrap">
+  <div class="mobile-inner">
+    <div class="mobile-icon-big"><svg viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg></div>
+    <div class="mobile-text">
+      <h3>100% compatible con todos los celulares</h3>
+      <p>Nexo Escolar funciona perfectamente desde cualquier dispositivo móvil, sin necesidad de instalar nada. Docentes, directivos y familias acceden desde sus teléfonos con la misma experiencia que en computadora.</p>
+      <div class="mobile-pills"><span class="mpill">iPhone</span><span class="mpill">Android</span><span class="mpill">Tablet</span><span class="mpill">Computadora</span><span class="mpill">Sin instalación</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="about-wrap" id="nosotros">
+  <div class="about-inner">
+    <div class="about-text">
+      <div class="slabel-w">Sobre Nexo Escolar</div>
+      <div class="exp-badge"><div class="exp-num">+10</div><div class="exp-text">años trabajando<br>con jardines de infantes</div></div>
+      <h2>Una solución construida junto a los jardines, a lo largo de los años</h2>
+      <p>Nexo Escolar no nació en una oficina mirando un pizarrón. Nació de escuchar, de estar cerca, de entender cómo funciona realmente el día a día de un jardín de infantes.</p>
+      <p>Con más de 10 años de experiencia trabajando junto a instituciones de nivel inicial, fuimos construyendo esta plataforma de a poco, a medida que cada jardín nos planteaba sus necesidades. Cada módulo tiene detrás una conversación real, un problema concreto que alguien nos trajo y que resolvimos juntos.</p>
+      <p>Esa es la diferencia: Nexo Escolar no se adapta al nivel inicial, fue creado por y para el nivel inicial.</p>
+      <div class="ai-pill"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.22 4.22l2.12 2.12M17.66 17.66l2.12 2.12M2 12h3M19 12h3M4.22 19.78l2.12-2.12M17.66 6.34l2.12-2.12"/></svg>Funcionalidades con inteligencia artificial integrada</div>
+      <p>Y no nos quedamos quietos. Así como crecimos con las necesidades de los jardines, también incorporamos lo último en tecnología. Hoy Nexo Escolar tiene funcionalidades con IA integrada — como la transcripción automática de voz en informes — y seguimos sumando innovación.</p>
+    </div>
+    <div class="about-cards">
+      <div class="about-card"><div class="about-card-header"><div class="about-card-icon"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div><h4>Construida con los jardines, no para los jardines</h4></div><p>Cada funcionalidad existe porque un jardín la necesitó. Más de una década de escucha activa está detrás de cada pantalla.</p></div>
+      <div class="about-card"><div class="about-card-header"><div class="about-card-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.22 4.22l2.12 2.12M17.66 17.66l2.12 2.12M2 12h3M19 12h3M4.22 19.78l2.12-2.12M17.66 6.34l2.12-2.12"/></svg></div><h4>Tecnología de última generación</h4></div><p>Incorporamos IA y nuevas tecnologías de forma constante para que los jardines siempre cuenten con las mejores herramientas.</p></div>
+      <div class="about-card"><div class="about-card-header"><div class="about-card-icon"><svg viewBox="0 0 24 24"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg></div><h4>Siempre en evolución</h4></div><p>Cuando aparece una nueva necesidad, nos adaptamos. El sistema crece en base al uso real de los jardines.</p></div>
+      <div class="about-card"><div class="about-card-header"><div class="about-card-icon"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.18 2 2 0 0 1 3.6 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.64a16 16 0 0 0 6 6l.94-.94a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div><h4>Acompañamiento real</h4></div><p>Soporte cercano y personalizado. No sos un número de ticket: sabemos cómo funciona tu jardín.</p></div>
+    </div>
+  </div>
+</div>
+
+<div class="domain-wrap">
+  <div class="domain-inner">
+    <div class="domain-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div>
+    <div class="domain-text">
+      <div class="opt-badge">Opcional</div>
+      <h3>Tu jardín puede tener su propio dominio</h3>
+      <p>Por defecto, el acceso corre bajo <strong>nexoescolar.com.ar</strong>. Pero si tu jardín tiene un dominio propio — o querés uno — podemos configurarlo para que familias y equipo ingresen desde <strong>tu propia dirección web</strong>. Sin ningún cambio visible en la plataforma.</p>
+    </div>
+  </div>
+</div>
+
+<div class="why-wrap">
+  <div class="why-inner">
+    <div class="slabel">Por qué Nexo Escolar</div>
+    <h2 class="sh2" style="margin-top:10px">Pensado para la realidad de un jardín</h2>
+    <p class="slead">Una herramienta construida pensando en cómo funciona el día a día del nivel inicial.</p>
+    <div class="why-grid">
+      <div class="why-item"><div class="why-num">1</div><div><h3>Todo conectado</h3><p>Docentes, directivos y familias comparten el mismo sistema. Sin información duplicada.</p></div></div>
+      <div class="why-item"><div class="why-num">2</div><div><h3>Fácil desde el primer día</h3><p>Interfaz pensada para que cualquier docente o administrativo lo adopte sin capacitación prolongada.</p></div></div>
+      <div class="why-item"><div class="why-num">3</div><div><h3>A medida de cada jardín</h3><p>Cada institución activa los módulos que necesita. Sin pagar por lo que no se usa.</p></div></div>
+      <div class="why-item"><div class="why-num">4</div><div><h3>Las familias también ganan</h3><p>Acceso desde el celular a los diaritos, comunicados, informes y pagos. Más cerca del jardín.</p></div></div>
+    </div>
+  </div>
+</div>
+
+<div class="pricing-wrap" id="precio">
+  <div class="site">
+    <div class="pricing-box">
+      <span class="slabel-dark">Precio</span>
+      <h3>Un valor pensado para cada jardín</h3>
+      <p>El costo se calcula según la cantidad de alumnos y los módulos que elige el jardín. Sin paquetes fijos ni funcionalidades que no se usan.</p>
+      <div class="pricing-tags"><span class="ptag">Según cantidad de alumnos</span><span class="ptag">Según módulos activos</span><span class="ptag">Sin sorpresas</span></div>
+      <a href="#contacto" class="btn-w">Consultar precio para mi jardín</a>
+    </div>
+  </div>
+</div>
+
+<div class="contact-wrap" id="contacto">
+  <div class="site"><div class="contact-inner">
+    <div class="slabel">Contacto</div>
+    <h2 style="margin-top:10px">¿Querés conocer Nexo Escolar?</h2>
+    <p class="sub">Completá el formulario y te contactamos para mostrarte cómo funciona y armar una propuesta para tu jardín.</p>
+    <form id="contact-form" novalidate>
+      <div class="form-row">
+        <div class="form-group"><label for="nombre">Nombre</label><input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required></div>
+        <div class="form-group"><label for="cargo">Cargo</label><input type="text" id="cargo" name="cargo" placeholder="Director/a, secretario/a..."></div>
+      </div>
+      <div class="form-group"><label for="jardin">Nombre del jardín</label><input type="text" id="jardin" name="jardin" placeholder="Ej: Jardín El Arcoíris" required></div>
+      <div class="form-group"><label for="alumnos">Cantidad aproximada de alumnos</label><select id="alumnos" name="alumnos"><option value="">Seleccioná...</option><option>Menos de 50</option><option>50 a 100</option><option>100 a 200</option><option>Más de 200</option></select></div>
+      <div class="form-group"><label for="email">Email</label><input type="email" id="email" name="email" placeholder="correo@jardin.edu.ar" required></div>
+      <div class="form-group"><label for="mensaje">Mensaje (opcional)</label><textarea id="mensaje" name="mensaje" placeholder="¿Alguna consulta puntual?"></textarea></div>
+      <button type="submit" class="form-submit">Enviar consulta</button>
+      <p class="form-note">Respondemos dentro de las 24 horas hábiles.</p>
+    </form>
+  </div></div>
+</div>
+
+<div class="site">
+  <footer>
+    <a href="/"><img src="logo.png" style="height:28px;width:auto;opacity:.65" alt="Nexo Escolar"></a>
+    <p>© 2025 Nexo Escolar · nexoescolar.com.ar</p>
+    <a href="mailto:nexoescolar10@gmail.com" class="mail">nexoescolar10@gmail.com</a>
+  </footer>
+</div>
+
+<script>
+  function tog(card) {
+    var was = card.classList.contains('open');
+    document.querySelectorAll('.mod-card').forEach(function(c){ c.classList.remove('open'); });
+    if (!was) card.classList.add('open');
+  }
+  document.getElementById('contact-form').addEventListener('submit', function(e){
+    e.preventDefault();
+    var nombre = document.getElementById('nombre').value.trim();
+    var jardin = document.getElementById('jardin').value.trim();
+    var email = document.getElementById('email').value.trim();
+    if (!nombre || !jardin || !email) { alert('Por favor completá los campos obligatorios: nombre, jardín y email.'); return; }
+    var cargo = document.getElementById('cargo').value.trim();
+    var alumnos = document.getElementById('alumnos').value;
+    var mensaje = document.getElementById('mensaje').value.trim();
+    var body = 'Nombre: ' + nombre + '\nCargo: ' + cargo + '\nJardín: ' + jardin + '\nAlumnos: ' + alumnos + '\nEmail: ' + email + '\n\nMensaje:\n' + mensaje;
+    window.location.href = 'mailto:nexoescolar10@gmail.com?subject=Consulta%20desde%20nexoescolar.com.ar%20%E2%80%94%20' + encodeURIComponent(jardin) + '&body=' + encodeURIComponent(body);
+  });
+</script>
+
+</body>
+</html>
